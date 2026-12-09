@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Sep 22, 2026 at 07:58 PM
+-- Generation Time: Dec 09, 2026 at 05:16 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.0.30
 
@@ -238,19 +238,148 @@ INSERT INTO `activity_logs` (`id`, `user_id`, `user_type`, `action`, `entity_typ
 (191, 8, '', 'remote_access_enter', 'branch_remote_access', 26, 'Super Admin accessed branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 16:36:06'),
 (192, NULL, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 16:37:11'),
 (193, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 16:37:29'),
-(194, 47, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 16:38:03'),
-(195, 47, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 16:40:00'),
+(194, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 16:38:03'),
+(195, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 16:40:00'),
 (196, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:16:59'),
-(197, 45, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:17:19'),
-(198, 47, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:19:12'),
+(197, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:17:19'),
+(198, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:19:12'),
 (199, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:20:24'),
-(200, 45, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:20:39'),
+(200, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:20:39'),
 (201, NULL, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 17:21:49'),
-(202, 45, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:22:45'),
+(202, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:22:45'),
 (203, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:40:54'),
 (204, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 17:50:56'),
 (205, 8, '', 'remote_access_enter', 'branch_remote_access', 26, 'Super Admin accessed branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 17:50:59'),
-(206, 45, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:55:29');
+(206, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 17:55:29'),
+(207, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:05:18'),
+(208, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:11:40'),
+(209, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:13:26'),
+(210, 8, '', 'remote_access_enter', 'branch_remote_access', 26, 'Super Admin accessed branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:13:29'),
+(211, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:13:37'),
+(212, NULL, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 18:20:47'),
+(213, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:21:49'),
+(214, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:27:24'),
+(215, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:27:54'),
+(216, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:28:08'),
+(217, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:28:54'),
+(218, 8, '', 'remote_access_enter', 'branch_remote_access', 26, 'Super Admin accessed branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:29:31'),
+(219, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:29:35'),
+(220, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:29:45'),
+(221, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:30:52'),
+(222, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:31:22'),
+(223, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:33:29'),
+(224, NULL, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 18:46:04'),
+(225, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:50:13'),
+(226, NULL, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 18:53:14'),
+(227, 8, '', 'remote_access_enter', 'branch_remote_access', 26, 'Super Admin accessed branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0', '2026-09-22 18:54:47'),
+(228, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:56:21'),
+(229, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:57:21'),
+(230, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 18:58:41'),
+(231, 8, '', 'remote_access_enter', 'branch_remote_access', 26, 'Super Admin accessed branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 18:58:46'),
+(232, 8, '', 'remote_access_exit', 'branch_remote_access', 26, 'Super Admin exited branch IPIL BRANCH (jusde henz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 18:59:09'),
+(233, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:03:00'),
+(234, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:03:31'),
+(235, NULL, '', 'branch_deactivated', 'branch', 26, 'Branch closed: IPIL BRANCH', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 19:03:42'),
+(236, 8, '', 'remote_access_exit', 'branch_remote_access', 27, 'Super Admin exited branch IPIL BRANCH (Jusde camay).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 19:05:38'),
+(237, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:06:17'),
+(238, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:08:04'),
+(239, 8, '', 'remote_access_exit', 'branch_remote_access', 27, 'Super Admin exited branch IPIL BRANCH (Jusde camay).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 19:08:15'),
+(240, 56, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 19:08:47'),
+(241, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:08:58'),
+(242, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:09:56'),
+(243, 58, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:10:31'),
+(244, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:12:58'),
+(245, 58, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:13:13'),
+(246, 59, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:38:15'),
+(247, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:38:45'),
+(248, 58, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:48:33'),
+(249, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 19:54:49'),
+(250, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:06:50'),
+(251, NULL, '', 'branch_deactivated', 'branch', 27, 'Branch closed: IPIL BRANCH', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:14:25'),
+(252, 8, '', 'remote_access_exit', 'branch_remote_access', 27, 'Super Admin exited branch IPIL BRANCH (Jusde camay).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:14:43'),
+(253, 8, '', 'remote_access_exit', 'branch_remote_access', 27, 'Super Admin exited branch IPIL BRANCH (Jusde camay).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:15:30'),
+(254, 8, '', 'remote_access_enter', 'branch_remote_access', 28, 'Super Admin accessed branch IPIL (JUSDE CAMAY).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:15:33'),
+(255, 8, '', 'remote_access_exit', 'branch_remote_access', 28, 'Super Admin exited branch IPIL (JUSDE CAMAY).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:16:58'),
+(256, 8, '', 'remote_access_exit', 'branch_remote_access', 27, 'Super Admin exited branch IPIL BRANCH (Jusde camay).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:17:49'),
+(257, NULL, '', 'branch_deactivated', 'branch', 28, 'Branch closed: IPIL', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:18:04'),
+(258, 8, '', 'remote_access_exit', 'branch_remote_access', 29, 'Super Admin exited branch ADASD (SASD ASD).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:19:53'),
+(259, 8, '', 'remote_access_enter', 'branch_remote_access', 30, 'Super Admin accessed branch asdas (jusdehenz hhenz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:19:59'),
+(260, 8, '', 'remote_access_exit', 'branch_remote_access', 30, 'Super Admin exited branch asdas (jusdehenz hhenz).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:20:15'),
+(261, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:20:36'),
+(262, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:21:29'),
+(263, NULL, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:33:43'),
+(264, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:33:55'),
+(265, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:34:11'),
+(266, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:34:27'),
+(267, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:34:40'),
+(268, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:34:55'),
+(269, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:48:06'),
+(270, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:48:14'),
+(271, NULL, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:48:22'),
+(272, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:51:39'),
+(273, NULL, '', 'branch_deactivated', 'branch', 30, 'Branch closed: asdas', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:51:46'),
+(274, NULL, '', 'branch_deactivated', 'branch', 29, 'Branch closed: ADASD', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:51:47'),
+(275, 8, '', 'remote_access_exit', 'branch_remote_access', 31, 'Super Admin exited branch 12312 (asdas asdas).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:53:04'),
+(276, 8, '', 'remote_access_exit', 'branch_remote_access', 32, 'Super Admin exited branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:53:14'),
+(277, 8, '', 'remote_access_exit', 'branch_remote_access', 31, 'Super Admin exited branch 12312 (asdas asdas).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:54:30'),
+(278, 69, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 20:54:42'),
+(279, 8, '', 'remote_access_enter', 'branch_remote_access', 32, 'Super Admin accessed branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:55:52'),
+(280, 8, '', 'remote_access_exit', 'branch_remote_access', 32, 'Super Admin exited branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:56:39');
+INSERT INTO `activity_logs` (`id`, `user_id`, `user_type`, `action`, `entity_type`, `entity_id`, `description`, `ip_address`, `user_agent`, `created_at`) VALUES
+(281, 8, '', 'remote_access_exit', 'branch_remote_access', 32, 'Super Admin exited branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:57:07'),
+(282, 8, '', 'remote_access_enter', 'branch_remote_access', 32, 'Super Admin accessed branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:57:08'),
+(283, 8, '', 'remote_access_exit', 'branch_remote_access', 32, 'Super Admin exited branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:57:12'),
+(284, 8, '', 'remote_access_enter', 'branch_remote_access', 31, 'Super Admin accessed branch 12312 (asdas asdas).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:57:14'),
+(285, 8, '', 'remote_access_exit', 'branch_remote_access', 31, 'Super Admin exited branch 12312 (asdas asdas).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:57:19'),
+(286, 8, '', 'remote_access_enter', 'branch_remote_access', 32, 'Super Admin accessed branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:57:20'),
+(287, 8, '', 'remote_access_exit', 'branch_remote_access', 32, 'Super Admin exited branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:57:36'),
+(288, 8, '', 'remote_access_enter', 'branch_remote_access', 32, 'Super Admin accessed branch sdad (123 123).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 20:57:38'),
+(289, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:57:50'),
+(290, 69, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 20:58:06'),
+(291, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 20:59:10'),
+(292, 67, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:00:01'),
+(293, 67, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:00:20'),
+(294, 68, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:00:29'),
+(295, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:00:56'),
+(296, 72, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:01:07'),
+(297, 72, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:05:15'),
+(298, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:05:26'),
+(299, 68, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:05:41'),
+(300, 73, 'rider', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 21:07:08'),
+(301, 69, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 21:09:20'),
+(302, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:14:55'),
+(303, 68, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:16:18'),
+(304, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:21:31'),
+(305, 68, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:23:27'),
+(306, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:23:45'),
+(307, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:25:53'),
+(308, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:27:24'),
+(309, 68, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:27:35'),
+(310, 71, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:35:07'),
+(311, 73, 'rider', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 21:37:57'),
+(312, 68, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 21:45:25'),
+(313, 73, 'rider', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 21:46:16'),
+(314, 69, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-09-22 21:59:06'),
+(315, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-09-22 22:00:12'),
+(316, 8, '', 'remote_access_exit', 'branch_remote_access', 27, 'Super Admin exited branch IPIL BRANCH (Jusde camay).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 22:02:31'),
+(317, 8, '', 'remote_access_enter', 'branch_remote_access', 31, 'Super Admin accessed branch 12312 (asdas asdas).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 22:02:50'),
+(318, 8, '', 'remote_access_exit', 'branch_remote_access', 31, 'Super Admin exited branch 12312 (asdas asdas).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '2026-09-22 22:02:53'),
+(319, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 09:34:30'),
+(320, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 11:05:54'),
+(321, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 16:31:56'),
+(322, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 18:57:58'),
+(323, 8, '', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 18:58:38'),
+(324, 8, '', 'remote_access_enter', 'branch_remote_access', 31, 'Super Admin accessed branch 12312 (asdas asdas).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36', '2026-10-14 18:59:45'),
+(325, 8, '', 'remote_access_exit', 'branch_remote_access', 31, 'Super Admin exited branch 12312 (asdas asdas).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36', '2026-10-14 18:59:52'),
+(326, 8, '', 'remote_access_enter', 'branch_remote_access', 33, 'Super Admin accessed branch 1221 (dasd 121).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36', '2026-10-14 18:59:54'),
+(327, 8, '', 'remote_access_exit', 'branch_remote_access', 33, 'Super Admin exited branch 1221 (dasd 121).', '192.168.254.181', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36', '2026-10-14 19:00:01'),
+(328, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 19:55:54'),
+(329, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 19:56:44'),
+(330, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 20:10:17'),
+(331, 75, 'cashier', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 20:11:05'),
+(332, 55, 'admin', 'login', NULL, NULL, 'User logged in', '192.168.254.181', NULL, '2026-10-14 20:48:11'),
+(333, 56, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-10-14 21:24:27'),
+(334, 56, 'customer', 'login', NULL, NULL, 'User logged in', '192.168.254.132', NULL, '2026-10-14 21:24:53');
 
 -- --------------------------------------------------------
 
@@ -278,7 +407,10 @@ CREATE TABLE `admins` (
 --
 
 INSERT INTO `admins` (`id`, `user_id`, `first_name`, `last_name`, `phone`, `profile_image`, `resume_file`, `resume_name`, `permissions`, `created_at`, `updated_at`, `branch_id`) VALUES
-(17, 45, 'jusde', 'henz', '', NULL, NULL, NULL, '{\"manage_products\":true,\"manage_categories\":true,\"manage_orders\":true}', '2026-09-22 12:36:02', '2026-09-22 12:36:02', 26);
+(18, 55, 'Jusde', 'camay', '12121', NULL, NULL, NULL, '{\"manage_products\":true,\"manage_categories\":true,\"manage_orders\":true}', '2026-09-22 19:05:27', '2026-09-22 19:05:27', 27),
+(22, 67, 'asdas', 'asdas', '2312', NULL, NULL, NULL, '{\"manage_products\":true,\"manage_categories\":true,\"manage_orders\":true}', '2026-09-22 20:52:09', '2026-09-22 20:52:09', 31),
+(23, 68, '123', '123', '12312', NULL, NULL, NULL, '{\"manage_products\":true,\"manage_categories\":true,\"manage_orders\":true}', '2026-09-22 20:52:45', '2026-09-22 20:52:45', 32),
+(24, 74, 'dasd', '121', '231', NULL, NULL, NULL, '{\"manage_products\":true,\"manage_categories\":true,\"manage_orders\":true}', '2026-09-22 22:07:18', '2026-09-22 22:07:18', 33);
 
 -- --------------------------------------------------------
 
@@ -303,11 +435,10 @@ INSERT INTO `announcements` (`id`, `message`, `branch_id`, `created_by`, `create
 (2, 'hello worlddd', NULL, 8, '2026-09-21 16:49:17'),
 (3, 'hello world', NULL, 8, '2026-09-21 16:49:24'),
 (4, 'hello?', NULL, 8, '2026-09-21 16:51:57'),
-(11, 'Low stock alert: 12 is running low at 1 units in this branch. Please restock soon.', 26, 8, '2026-09-22 14:53:47'),
-(12, 'Low stock alert: matchaaaaa is running low at 10 units in this branch. Please restock soon.', 26, 8, '2026-09-22 15:15:35'),
-(13, 'Low stock alert: matcha is running low at 10 units in this branch. Please restock soon.', 26, 8, '2026-09-22 15:16:20'),
-(14, 'Low stock alert: matcha is running low at 10 units in this branch. Please restock soon.', 26, 8, '2026-09-22 15:20:19'),
-(15, 'Low stock alert: 11 is running low at 1 units in this branch. Please restock soon.', 26, 45, '2026-09-22 17:26:13');
+(16, 'hello?', NULL, 8, '2026-10-14 18:58:57'),
+(17, 'Low stock alert: test is running low at 1 units in this branch. Please restock soon.', 27, 55, '2026-10-14 19:57:45'),
+(18, 'Low stock alert: 1 is running low at 1 units in this branch. Please restock soon.', 27, 55, '2026-10-14 19:57:56'),
+(19, 'Low stock alert: 1 has only 1 units left in this branch. Please restock immediately.', 27, 75, '2026-10-14 20:11:24');
 
 -- --------------------------------------------------------
 
@@ -334,7 +465,13 @@ CREATE TABLE `branches` (
 --
 
 INSERT INTO `branches` (`id`, `name`, `code`, `address`, `phone`, `latitude`, `longitude`, `location`, `is_active`, `created_at`, `updated_at`) VALUES
-(26, 'IPIL BRANCH', 'IPIL-BRANCH', 'Villafuerte Street, Ipil, Zamboanga Sibugay, Philippines', '', 7.78267000, 122.58619100, 'Villafuerte Street, Ipil, Zamboanga Sibugay, Philippines', 1, '2026-09-22 12:36:02', '2026-09-22 12:36:02');
+(27, 'IPIL BRANCH', 'IPIL-BRANCH', 'Ladiero Street, Ipil, Zamboanga Sibugay, Philippines', '12121', 7.77664900, 122.58676800, 'Ladiero Street, Ipil, Zamboanga Sibugay, Philippines', 0, '2026-09-22 19:05:27', '2026-09-22 20:14:25'),
+(28, 'IPIL', 'IPIL', 'Ipil, Zamboanga Sibugay, Philippines', '12212', 7.77494800, 122.59020500, 'Ipil, Zamboanga Sibugay, Philippines', 0, '2026-09-22 20:15:23', '2026-09-22 20:18:04'),
+(29, 'ADASD', 'ADASD', 'Sultan Kudarat, Philippines', 'AASD', 6.69734300, 124.36462100, 'Sultan Kudarat, Philippines', 0, '2026-09-22 20:18:42', '2026-09-22 20:51:47'),
+(30, 'asdas', 'ASDAS', 'Pagadian-Zamboanga City Highway, Ipil, Zamboanga Sibugay, Philippines', '2121', 7.78073100, 122.58576500, 'Pagadian-Zamboanga City Highway, Ipil, Zamboanga Sibugay, Philippines', 0, '2026-09-22 20:19:24', '2026-09-22 20:51:46'),
+(31, '12312', '12312', 'Don Apolinar Velez Street, Poblacion, Cagayan de Oro, Philippines', '2312', 8.48170000, 124.64670000, 'Don Apolinar Velez Street, Poblacion, Cagayan de Oro, Philippines', 1, '2026-09-22 20:52:09', '2026-09-22 20:52:09'),
+(32, 'sdad', 'SDAD', 'Ipil, Zamboanga Sibugay, Philippines', '12312', 7.78192100, 122.58680600, 'Ipil, Zamboanga Sibugay, Philippines', 1, '2026-09-22 20:52:45', '2026-09-22 20:52:45'),
+(33, '1221', '1221', 'Don Apolinar Velez Street, Poblacion, Cagayan de Oro, Philippines', '231', 8.48170000, 124.64670000, 'Don Apolinar Velez Street, Poblacion, Cagayan de Oro, Philippines', 1, '2026-09-22 22:07:18', '2026-09-22 22:07:18');
 
 -- --------------------------------------------------------
 
@@ -395,8 +532,9 @@ CREATE TABLE `cashiers` (
 --
 
 INSERT INTO `cashiers` (`id`, `user_id`, `branch_id`, `first_name`, `last_name`, `phone`, `profile_image`, `resume_file`, `resume_name`, `employee_id`, `total_orders_processed`, `created_at`, `updated_at`) VALUES
-(6, 47, 26, 'jusdeee', 'henzz', '', NULL, NULL, NULL, 'CASH-JU47', 0, '2026-09-22 14:04:54', '2026-09-22 14:09:33'),
-(7, 48, 26, 'jussdee', 'camay', 'adsas', NULL, NULL, NULL, 'CASH-JU48', 0, '2026-09-22 14:09:17', '2026-09-22 14:09:31');
+(14, 71, 32, '21', '2121', '12121', NULL, NULL, NULL, 'CASH-2171', 0, '2026-09-22 20:57:04', '2026-09-22 20:57:04'),
+(15, 72, 31, 'jusde', 'jusde', '', NULL, NULL, NULL, 'CASH-JU72', 0, '2026-09-22 21:00:15', '2026-09-22 21:00:15'),
+(16, 75, 27, 'testtt', 'testtt', '1297312973', NULL, NULL, NULL, 'CASH-TE75', 0, '2026-10-14 20:10:43', '2026-10-14 20:10:43');
 
 -- --------------------------------------------------------
 
@@ -422,20 +560,9 @@ CREATE TABLE `categories` (
 --
 
 INSERT INTO `categories` (`id`, `name`, `description`, `image`, `icon`, `sort_order`, `is_active`, `created_at`, `updated_at`, `branch_id`) VALUES
-(20, '', '', NULL, NULL, NULL, 0, '2026-09-18 15:47:56', '2026-09-21 18:48:08', 16),
-(25, '1', '1', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9BWsHzKWXY3orjOriG-fEK5zNHO5nvvAX-j72BuCXGg&s=10', '1', 0, 0, '2026-09-18 16:47:02', '2026-09-21 18:48:08', 16),
-(26, 'A', 'A', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9BWsHzKWXY3orjOriG-fEK5zNHO5nvvAX-j72BuCXGg&s=10', '☕', 0, 0, '2026-09-18 16:47:10', '2026-09-21 18:48:08', 16),
-(27, '11', '11', 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbwAAAIyCAYAAACw4n/qAAAQAElEQVR4Aez9abAlyXUeCH6fe8S9972XWZm1ovZ9ycpakFmJqkJVoYACiVUEILLbSm0ktVA91miT2igTZWr1SGwbpH5oM8nUY+zpGcOYzXDM+kePlWbU0ybr1rT12FAy0UbLkBJBEhAJgACxA7WgltzeuzfCvb/P4/p99718Vaglq3K7XvHFcT9+/', 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbwAAAIyCAYAAACw4n/qAAAQAElEQVR4Aez9abAlyXUeCH6fe8S9972XWZm1ovZ9ycpakFmJqkJVoYACiVUEILLbSm0ktVA91miT2igTZWr1SGwbpH5oM8nUY+zpGcOYzXDM+kePlWbU0ybr1rT12FAy0UbLkBJBEhAJgACxA7WgltzeuzfCvb/P4/p99718Vaglq3K7XvHFcT9+/', 0, 0, '2026-09-19 08:33:45', '2026-09-21 18:48:08', 16),
-(28, '1', '1', '', '', 0, 0, '2026-09-19 08:33:52', '2026-09-21 18:48:08', 16),
-(29, '1', '1', '', '', 0, 1, '2026-09-20 08:45:34', '2026-09-21 18:48:08', 16),
-(30, 'PAMAHAW', 'PANG BUNTAG', '', '', 0, 1, '2026-09-21 16:32:05', '2026-09-21 16:32:05', 16),
-(31, 'Coffee', '', '', '', 0, 1, '2026-09-22 14:37:43', '2026-09-22 14:37:43', 26),
-(32, 'Iced Coffee', '', '', '', 0, 1, '2026-09-22 14:37:48', '2026-09-22 14:37:48', 26),
-(33, 'Non-Coffee', '', '', '', 0, 1, '2026-09-22 14:37:53', '2026-09-22 14:37:53', 26),
-(34, 'Refreshers & Drinks', '', '', '', 0, 1, '2026-09-22 14:38:00', '2026-09-22 14:38:00', 26),
-(35, 'Pastries', '', '', '', 0, 1, '2026-09-22 14:38:06', '2026-09-22 14:38:06', 26),
-(36, 'Cakes & Desserts', '', '', '', 0, 1, '2026-09-22 14:38:12', '2026-09-22 14:38:12', 26),
-(37, 'Food', '', '', '', 0, 1, '2026-09-22 14:38:18', '2026-09-22 14:38:18', 26);
+(38, 'DRINK', 'UHAW KA?', '', '', 0, 1, '2026-09-22 19:06:31', '2026-09-22 19:06:31', 27),
+(39, '1', '', '', '', 0, 1, '2026-09-22 20:21:07', '2026-09-22 20:21:07', 30),
+(40, '1', '', '1', '1', 0, 1, '2026-09-22 20:55:10', '2026-09-22 20:55:10', 32);
 
 -- --------------------------------------------------------
 
@@ -485,6 +612,14 @@ CREATE TABLE `customers` (
   `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+--
+-- Dumping data for table `customers`
+--
+
+INSERT INTO `customers` (`id`, `user_id`, `branch_id`, `first_name`, `last_name`, `phone`, `profile_image`, `latitude`, `longitude`, `location`, `loyalty_points`, `total_orders`, `total_spent`, `created_at`, `updated_at`) VALUES
+(12, 56, 27, 'Jusdee', 'Dood', '09618281745', NULL, 7.77605040, 122.58491630, ', Ipil, Zamboanga Peninsula', 513, 4, 514.98, '2026-09-22 19:08:38', '2026-09-22 20:06:30'),
+(15, 69, 32, 'Jusde', 'Henz', '89616281745', NULL, 7.77604130, 122.58493080, ', Ipil, Zamboanga Peninsula', 104, 3, 105.78, '2026-09-22 20:54:17', '2026-09-22 21:33:11');
+
 -- --------------------------------------------------------
 
 --
@@ -506,6 +641,13 @@ CREATE TABLE `deliveries` (
   `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
   `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+--
+-- Dumping data for table `deliveries`
+--
+
+INSERT INTO `deliveries` (`id`, `order_id`, `rider_id`, `status`, `pickup_latitude`, `pickup_longitude`, `delivery_latitude`, `delivery_longitude`, `distance_km`, `estimated_arrival`, `actual_arrival`, `created_at`, `updated_at`) VALUES
+(1, 46, 6, 'en_route_to_shop', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '2026-09-22 21:09:49', '2026-09-22 21:45:55');
 
 -- --------------------------------------------------------
 
@@ -582,21 +724,13 @@ CREATE TABLE `inventory` (
 --
 
 INSERT INTO `inventory` (`id`, `product_id`, `size`, `quantity`, `low_stock_threshold`, `last_restocked`, `created_at`, `updated_at`) VALUES
-(39, 32, 'medium', 1000, 10, '2026-09-21 17:12:12', '2026-09-21 17:12:12', '2026-09-21 17:12:12'),
-(43, 33, 'medium', 8, 10, '2026-09-21 18:20:17', '2026-09-21 18:20:17', '2026-09-21 18:20:17'),
-(44, 34, 'medium', 12, 10, '2026-09-21 18:23:08', '2026-09-21 18:23:08', '2026-09-21 18:23:08'),
-(45, 35, 'medium', 100, 10, '2026-09-21 18:54:16', '2026-09-21 18:54:16', '2026-09-21 18:54:16'),
-(46, 37, 'medium', 1, 10, '2026-09-22 14:53:47', '2026-09-22 14:53:47', '2026-09-22 14:53:47'),
-(47, 38, 'medium', 10, 10, '2026-09-22 15:15:35', '2026-09-22 15:15:35', '2026-09-22 15:15:35'),
-(49, 39, 'medium', 10, 10, '2026-09-22 15:20:19', '2026-09-22 15:20:19', '2026-09-22 15:20:19'),
-(50, 40, 'medium', 12, 10, '2026-09-22 15:20:39', '2026-09-22 15:20:39', '2026-09-22 15:20:39'),
-(51, 41, 'medium', 12, 10, '2026-09-22 15:20:51', '2026-09-22 15:20:51', '2026-09-22 15:20:51'),
-(52, 42, 'medium', 12, 10, '2026-09-22 17:17:40', '2026-09-22 17:17:40', '2026-09-22 17:17:40'),
-(53, 43, 'medium', 12, 10, '2026-09-22 17:17:58', '2026-09-22 17:17:58', '2026-09-22 17:17:58'),
-(54, 44, 'medium', 1, 10, '2026-09-22 17:26:13', '2026-09-22 17:26:13', '2026-09-22 17:26:13'),
-(55, 45, 'medium', 122, 10, '2026-09-22 17:27:13', '2026-09-22 17:27:13', '2026-09-22 17:27:13'),
-(56, 46, 'medium', 21, 10, '2026-09-22 17:50:21', '2026-09-22 17:50:21', '2026-09-22 17:50:21'),
-(57, 47, 'medium', 12, 10, '2026-09-22 17:56:18', '2026-09-22 17:56:18', '2026-09-22 17:56:18');
+(59, 49, 'medium', 12, 10, '2026-09-22 19:07:11', '2026-09-22 19:07:11', '2026-09-22 19:07:11'),
+(60, 50, 'medium', 12, 10, '2026-09-22 20:21:19', '2026-09-22 20:21:19', '2026-09-22 20:21:19'),
+(61, 51, 'medium', 12, 10, '2026-09-22 20:55:28', '2026-09-22 20:55:28', '2026-09-22 20:55:28'),
+(62, 52, 'medium', 100, 10, '2026-09-22 21:27:55', '2026-09-22 21:27:55', '2026-09-22 21:27:55'),
+(63, 53, 'medium', 11, 10, '2026-09-22 21:28:10', '2026-09-22 21:28:10', '2026-09-22 21:33:11'),
+(64, 54, 'medium', 1, 10, '2026-10-14 19:57:45', '2026-10-14 19:57:45', '2026-10-14 19:57:45'),
+(65, 55, 'medium', 1, 10, '2026-10-14 19:57:56', '2026-10-14 19:57:56', '2026-10-14 19:57:56');
 
 -- --------------------------------------------------------
 
@@ -615,6 +749,19 @@ CREATE TABLE `loyalty_points` (
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+--
+-- Dumping data for table `loyalty_points`
+--
+
+INSERT INTO `loyalty_points` (`id`, `customer_id`, `points`, `type`, `description`, `order_id`, `expiry_date`, `created_at`) VALUES
+(40, 12, 108, 'earned', 'Order points', 41, NULL, '2026-09-22 19:10:43'),
+(41, 12, 162, 'earned', 'Order points', 42, NULL, '2026-09-22 19:18:50'),
+(42, 12, 135, 'earned', 'Order points', 43, NULL, '2026-09-22 19:52:43'),
+(43, 12, 108, 'earned', 'Order points', 44, NULL, '2026-09-22 20:06:30'),
+(44, 15, 18, 'earned', 'Order points', 45, NULL, '2026-09-22 20:58:14'),
+(45, 15, 73, 'earned', 'Order points', 46, NULL, '2026-09-22 21:09:38'),
+(46, 15, 13, 'earned', 'Order points', 50, NULL, '2026-09-22 21:33:11');
+
 -- --------------------------------------------------------
 
 --
@@ -632,6 +779,19 @@ CREATE TABLE `notifications` (
   `is_read` tinyint(1) DEFAULT 0,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+--
+-- Dumping data for table `notifications`
+--
+
+INSERT INTO `notifications` (`id`, `user_id`, `user_type`, `title`, `message`, `type`, `data`, `is_read`, `created_at`) VALUES
+(42, 56, 'customer', 'Order Placed', 'Your order has been placed successfully', 'order', '{\"order_id\":\"41\",\"order_number\":\"ORD202609225620\"}', 0, '2026-09-22 19:10:43'),
+(43, 56, 'customer', 'Order Placed', 'Your order has been placed successfully', 'order', '{\"order_id\":\"42\",\"order_number\":\"ORD202609223059\"}', 0, '2026-09-22 19:18:50'),
+(44, 56, 'customer', 'Order Placed', 'Your order has been placed successfully', 'order', '{\"order_id\":\"43\",\"order_number\":\"ORD202609228941\"}', 0, '2026-09-22 19:52:43'),
+(45, 56, 'customer', 'Order Placed', 'Your order has been placed successfully', 'order', '{\"order_id\":\"44\",\"order_number\":\"ORD202609223336\"}', 0, '2026-09-22 20:06:30'),
+(46, 69, 'customer', 'Order Placed', 'Your order has been placed successfully', 'order', '{\"order_id\":\"45\",\"order_number\":\"ORD202609226314\"}', 0, '2026-09-22 20:58:14'),
+(47, 69, 'customer', 'Order Placed', 'Your order has been placed successfully', 'order', '{\"order_id\":\"46\",\"order_number\":\"ORD202609229503\"}', 0, '2026-09-22 21:09:38'),
+(48, 69, 'customer', 'Order Placed', 'Your order has been placed successfully', 'order', '{\"order_id\":\"50\",\"order_number\":\"ORD202609229552\"}', 0, '2026-09-22 21:33:11');
 
 -- --------------------------------------------------------
 
@@ -677,6 +837,19 @@ CREATE TABLE `orders` (
   `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+--
+-- Dumping data for table `orders`
+--
+
+INSERT INTO `orders` (`id`, `order_number`, `reference_number`, `customer_id`, `branch_id`, `rider_id`, `cashier_id`, `status`, `order_type`, `subtotal`, `delivery_fee`, `tax`, `discount_amount`, `coupon_code`, `total`, `payment_method`, `payment_reference`, `payment_proof_url`, `payment_status`, `delivery_address`, `delivery_latitude`, `delivery_longitude`, `delivery_instructions`, `pickup_location`, `pickup_code`, `verification_code`, `security_check`, `cashier_verification_status`, `rider_verification_status`, `estimated_delivery_time`, `actual_delivery_time`, `notes`, `receipt_data`, `created_at`, `updated_at`) VALUES
+(41, 'ORD202609225620', 'REF202609225989', 12, 27, NULL, NULL, 'pending', 'pickup', 96.80, 0.00, 11.62, 0.00, NULL, 108.42, 'cash', NULL, NULL, 'pending', NULL, NULL, NULL, '', 'Main Coffee Counter', 'Q5M694', 'B1LOUT', 'pending', 'pending', 'pending', NULL, NULL, '', '{\"reference_number\":\"REF202609225989\",\"verification_code\":\"B1LOUT\",\"pickup_code\":\"Q5M694\",\"payment_method\":\"cash\",\"order_type\":\"pickup\",\"amount\":108.42,\"created_at\":\"2026-09-22T21:10:43+02:00\"}', '2026-09-22 19:10:43', '2026-09-22 19:10:43'),
+(42, 'ORD202609223059', 'REF202609227291', 12, 27, NULL, NULL, 'confirmed', 'pickup', 145.20, 0.00, 17.42, 0.00, NULL, 162.62, 'cash', NULL, NULL, 'pending', NULL, NULL, NULL, '', 'Main Coffee Counter', 'Y6WFV8', 'CVPNZH', 'pending', 'pending', 'pending', NULL, NULL, '', '{\"reference_number\":\"REF202609227291\",\"verification_code\":\"CVPNZH\",\"pickup_code\":\"Y6WFV8\",\"payment_method\":\"cash\",\"order_type\":\"pickup\",\"amount\":162.62,\"created_at\":\"2026-09-22T21:18:50+02:00\"}', '2026-09-22 19:18:50', '2026-09-22 21:13:20'),
+(43, 'ORD202609228941', 'REF202609223688', 12, 27, NULL, NULL, 'pending', 'pickup', 121.00, 0.00, 14.52, 0.00, NULL, 135.52, 'cash', NULL, NULL, 'pending', NULL, NULL, NULL, '', 'Main Coffee Counter', 'HLDUNR', '3THR1O', 'pending', 'pending', 'pending', NULL, NULL, '', '{\"reference_number\":\"REF202609223688\",\"verification_code\":\"3THR1O\",\"pickup_code\":\"HLDUNR\",\"payment_method\":\"cash\",\"order_type\":\"pickup\",\"amount\":135.52,\"created_at\":\"2026-09-22T21:52:43+02:00\"}', '2026-09-22 19:52:43', '2026-09-22 19:52:43'),
+(44, 'ORD202609223336', 'REF202609226970', 12, 27, NULL, NULL, 'ready', 'pickup', 96.80, 0.00, 11.62, 0.00, NULL, 108.42, 'cash', NULL, NULL, 'pending', NULL, NULL, NULL, '', 'Main Coffee Counter', 'UDB6HT', 'I65L2U', 'pending', 'pending', 'pending', NULL, NULL, '', '{\"reference_number\":\"REF202609226970\",\"verification_code\":\"I65L2U\",\"pickup_code\":\"UDB6HT\",\"payment_method\":\"cash\",\"order_type\":\"pickup\",\"amount\":108.42,\"created_at\":\"2026-09-22T22:06:30+02:00\"}', '2026-09-22 20:06:30', '2026-09-22 21:08:02'),
+(45, 'ORD202609226314', 'REF202609227597', 15, 32, NULL, 14, 'ready', 'pickup', 16.80, 0.00, 2.02, 0.00, NULL, 18.82, 'cash', NULL, NULL, 'pending', NULL, NULL, NULL, '', 'Main Coffee Counter', 'KRE3H9', 'TEZDAV', 'pending', 'pending', 'pending', NULL, NULL, '', '{\"reference_number\":\"REF202609227597\",\"verification_code\":\"TEZDAV\",\"pickup_code\":\"KRE3H9\",\"payment_method\":\"cash\",\"order_type\":\"pickup\",\"amount\":18.82,\"created_at\":\"2026-09-22T22:58:14+02:00\"}', '2026-09-22 20:58:14', '2026-09-22 21:23:37'),
+(46, 'ORD202609229503', 'REF202609225355', 15, 32, 6, NULL, 'preparing', 'delivery', 21.00, 50.00, 2.52, 0.00, NULL, 73.52, 'cash', NULL, NULL, 'pending', 'QHGM+PRR, Ipil, Zamboanga Peninsula, Philippines', 7.77605990, 122.58489890, '', 'Main Coffee Counter', 'AZNL8Y', 'NZ3BUK', 'pending', 'pending', 'pending', NULL, NULL, '', '{\"reference_number\":\"REF202609225355\",\"verification_code\":\"NZ3BUK\",\"pickup_code\":\"AZNL8Y\",\"payment_method\":\"cash\",\"order_type\":\"delivery\",\"amount\":73.52,\"created_at\":\"2026-09-22T23:09:38+02:00\"}', '2026-09-22 21:09:38', '2026-09-22 21:45:55'),
+(50, 'ORD202609229552', 'REF202609229701', 15, 32, NULL, 14, 'delivered', 'pickup', 12.00, 0.00, 1.44, 0.00, NULL, 13.44, 'cash', NULL, NULL, 'pending', NULL, NULL, NULL, '', 'Main Coffee Counter', 'S4CHPK', 'H6IGE7', 'pending', 'pending', 'pending', NULL, NULL, '', '{\"reference_number\":\"REF202609229701\",\"verification_code\":\"H6IGE7\",\"pickup_code\":\"S4CHPK\",\"payment_method\":\"cash\",\"order_type\":\"pickup\",\"amount\":13.44,\"created_at\":\"2026-09-22T23:33:11+02:00\"}', '2026-09-22 21:33:11', '2026-09-22 21:37:23');
+
 -- --------------------------------------------------------
 
 --
@@ -695,6 +868,19 @@ CREATE TABLE `order_items` (
   `notes` text DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+--
+-- Dumping data for table `order_items`
+--
+
+INSERT INTO `order_items` (`id`, `order_id`, `product_id`, `product_name`, `size`, `quantity`, `price`, `subtotal`, `notes`, `created_at`) VALUES
+(43, 41, 49, 'QWQW', 'small', 1, 96.80, 96.80, '', '2026-09-22 19:10:43'),
+(44, 42, 49, 'QWQW', 'large', 1, 145.20, 145.20, '', '2026-09-22 19:18:50'),
+(45, 43, 49, 'QWQW', 'medium', 1, 121.00, 121.00, '', '2026-09-22 19:52:43'),
+(46, 44, 49, 'QWQW', 'small', 1, 96.80, 96.80, '', '2026-09-22 20:06:30'),
+(47, 45, 51, '1', 'small', 1, 16.80, 16.80, '', '2026-09-22 20:58:14'),
+(48, 46, 51, '1', 'medium', 1, 21.00, 21.00, '', '2026-09-22 21:09:38'),
+(49, 50, 53, '12', 'medium', 1, 12.00, 12.00, '', '2026-09-22 21:33:11');
 
 -- --------------------------------------------------------
 
@@ -771,22 +957,13 @@ CREATE TABLE `products` (
 --
 
 INSERT INTO `products` (`id`, `category_id`, `name`, `description`, `ingredients`, `calories`, `is_featured`, `is_best_seller`, `is_3d_model`, `model_file`, `sort_order`, `is_active`, `created_at`, `updated_at`, `branch_id`) VALUES
-(32, 30, '1', '1', '', 0, 0, 0, 0, '', 0, 1, '2026-09-21 16:33:17', '2026-09-21 16:33:17', 16),
-(33, 30, 'TEST 3D', 'AD', '', 0, 0, 0, 1, 'premium_3d_coffee_cup.stl', 0, 1, '2026-09-21 17:22:35', '2026-09-21 17:22:35', 16),
-(34, 30, '12', '12', '', 0, 0, 0, 0, '', 0, 1, '2026-09-21 18:23:08', '2026-09-21 18:23:08', 16),
-(35, 30, 'das', 'asd', '', 0, 0, 0, 0, '', 0, 1, '2026-09-21 18:54:16', '2026-09-21 18:54:16', 16),
-(36, 31, 'tasty', '1', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 14:53:27', '2026-09-22 14:53:27', 26),
-(37, 31, '12', '132', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 14:53:47', '2026-09-22 14:53:58', 26),
-(38, 31, 'matchaaaaa', '121', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 15:15:35', '2026-09-22 15:15:35', 26),
-(39, 31, 'matcha', 'New product created from admin dashboard.', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 15:16:03', '2026-09-22 15:20:26', 26),
-(40, 31, '1', '1', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 15:20:39', '2026-09-22 15:20:39', 26),
-(41, 31, '12', '12', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 15:20:51', '2026-09-22 17:20:47', 26),
-(42, 33, 'testeron', 'aadsdsa', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 17:17:40', '2026-09-22 17:17:40', 26),
-(43, 32, 'testerom', 'sdeas', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 17:17:58', '2026-09-22 17:26:03', 26),
-(44, 31, '11', '11', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 17:26:13', '2026-09-22 17:55:42', 26),
-(45, 32, '1', '1', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 17:27:13', '2026-09-22 17:55:40', 26),
-(46, 33, '1', 'as', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 17:50:21', '2026-09-22 17:55:38', 26),
-(47, 31, 'az', 'asd', '', 0, 0, 0, 0, '', 0, 1, '2026-09-22 17:56:18', '2026-09-22 17:56:18', 26);
+(49, 38, 'QWQW', 'QWQW', '', 0, 0, 0, 0, '', 0, 1, '2026-09-22 19:07:11', '2026-09-22 19:07:11', 27),
+(50, 39, '2', '2', '', 0, 0, 0, 0, '', 0, 1, '2026-09-22 20:21:19', '2026-09-22 20:21:19', 30),
+(51, 40, '1', '1', '', 0, 0, 0, 0, '', 0, 1, '2026-09-22 20:55:28', '2026-09-22 20:55:28', 32),
+(52, 40, '121', '1', '', 0, 0, 0, 0, '', 0, 0, '2026-09-22 21:27:55', '2026-09-22 21:27:55', 32),
+(53, 40, '12', '12', '', 0, 0, 0, 0, '', 0, 1, '2026-09-22 21:28:10', '2026-09-22 21:28:10', 32),
+(54, 38, 'test', '1', '', 0, 0, 0, 0, '', 0, 0, '2026-10-14 19:57:45', '2026-10-14 19:57:45', 27),
+(55, 38, '1', '1', '', 0, 0, 0, 0, '', 0, 1, '2026-10-14 19:57:56', '2026-10-14 19:57:56', 27);
 
 -- --------------------------------------------------------
 
@@ -808,20 +985,11 @@ CREATE TABLE `product_images` (
 --
 
 INSERT INTO `product_images` (`id`, `product_id`, `image_url`, `is_primary`, `sort_order`, `created_at`) VALUES
-(20, 32, 'https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1200&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder', 1, 0, '2026-09-21 16:33:17'),
-(21, 33, 'https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1200&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder', 1, 0, '2026-09-21 17:22:35'),
-(22, 34, 'https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1200&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder', 1, 0, '2026-09-21 18:23:08'),
-(23, 35, 'https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1200&q=80&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder', 1, 0, '2026-09-21 18:54:16'),
-(24, 38, 'blob:http://localhost:3001/f2e467e0-99e7-4819-a3e7-cd0a873de0ec', 1, 0, '2026-09-22 15:15:35'),
-(25, 39, 'blob:http://localhost:3001/a1e63b4d-d4b2-4ae2-a423-3ebb7f81abcb', 1, 0, '2026-09-22 15:16:03'),
-(26, 40, 'blob:http://localhost:3001/fc78591f-ae75-4c42-b6b4-6e4d7b320b29', 1, 0, '2026-09-22 15:20:39'),
-(27, 41, 'blob:http://localhost:3001/687769bf-67fa-4f5f-a2e1-302d86a54375', 1, 0, '2026-09-22 15:20:51'),
-(28, 42, 'blob:http://localhost:3001/ded14ccf-4d22-406a-9bc8-0096feca1404', 1, 0, '2026-09-22 17:17:40'),
-(29, 43, 'blob:http://localhost:3001/88d9c4e4-bd28-4e4f-aefa-1ec86712d191', 1, 0, '2026-09-22 17:17:58'),
-(30, 44, 'blob:http://localhost:3001/957d2b9c-178e-42f8-b2cf-b3a4a0da4e03', 1, 0, '2026-09-22 17:26:13'),
-(31, 45, 'blob:http://localhost:3001/18c82661-b7de-4520-8984-29e24fe1f29b', 1, 0, '2026-09-22 17:27:13'),
-(32, 46, 'blob:http://localhost:3001/96f72cb6-0803-4a4f-bdea-6dbe4b0cb506', 1, 0, '2026-09-22 17:50:21'),
-(33, 47, 'blob:http://localhost:3001/632cbf75-492f-4748-bf00-cda41440d69c', 1, 0, '2026-09-22 17:56:18');
+(35, 49, '/ordertaker/backend/uploads/product_images/product_1790104023_4ce44532da0d.png', 1, 0, '2026-09-22 19:07:11'),
+(36, 50, '/ordertaker/backend/uploads/product_images/product_1790108474_a5d09cbbd344.png', 1, 0, '2026-09-22 20:21:19'),
+(37, 51, '/ordertaker/backend/uploads/product_images/product_1790110522_279ab62028d9.png', 1, 0, '2026-09-22 20:55:28'),
+(38, 52, '/ordertaker/backend/uploads/product_images/product_1790112465_93f70c458df1.png', 1, 0, '2026-09-22 21:27:55'),
+(39, 53, '/ordertaker/backend/uploads/product_images/product_1790112483_a0b94a7bfc7f.png', 1, 0, '2026-09-22 21:28:10');
 
 -- --------------------------------------------------------
 
@@ -843,44 +1011,27 @@ CREATE TABLE `product_sizes` (
 --
 
 INSERT INTO `product_sizes` (`id`, `product_id`, `size`, `price`, `calories`, `is_active`) VALUES
-(40, 32, 'medium', 1.00, 0, 1),
-(44, 33, 'medium', 12.00, 0, 1),
-(45, 34, 'medium', 12.00, 0, 1),
-(46, 35, 'small', 48.02, 0, 1),
-(47, 35, 'medium', 60.02, 0, 1),
-(48, 35, 'large', 72.02, 0, 1),
-(49, 36, 'small', 43.00, 0, 1),
-(50, 37, 'small', 40.00, 0, 1),
-(51, 37, 'medium', 50.00, 0, 1),
-(52, 37, 'large', 60.00, 0, 1),
-(53, 38, 'small', 40.00, 0, 1),
-(54, 38, 'medium', 50.00, 0, 1),
-(55, 38, 'large', 60.00, 0, 1),
-(60, 39, 'medium', 18.40, 0, 1),
-(61, 40, 'small', 9.60, 0, 1),
-(62, 40, 'medium', 12.00, 0, 1),
-(63, 40, 'large', 14.40, 0, 1),
-(64, 41, 'small', 96.80, 0, 1),
-(65, 41, 'medium', 121.00, 0, 1),
-(66, 41, 'large', 145.20, 0, 1),
-(67, 42, 'small', 9.60, 0, 1),
-(68, 42, 'medium', 12.00, 0, 1),
-(69, 42, 'large', 14.40, 0, 1),
-(70, 43, 'small', 9.60, 0, 1),
-(71, 43, 'medium', 12.00, 0, 1),
-(72, 43, 'large', 14.40, 0, 1),
-(73, 44, 'small', 8.80, 0, 1),
-(74, 44, 'medium', 11.00, 0, 1),
-(75, 44, 'large', 13.20, 0, 1),
-(76, 45, 'small', 9.60, 0, 1),
-(77, 45, 'medium', 12.00, 0, 1),
-(78, 45, 'large', 14.40, 0, 1),
-(79, 46, 'small', 18.40, 0, 1),
-(80, 46, 'medium', 23.00, 0, 1),
-(81, 46, 'large', 27.60, 0, 1),
-(82, 47, 'small', 9.60, 0, 1),
-(83, 47, 'medium', 12.00, 0, 1),
-(84, 47, 'large', 14.40, 0, 1);
+(88, 49, 'small', 96.80, 0, 1),
+(89, 49, 'medium', 121.00, 0, 1),
+(90, 49, 'large', 145.20, 0, 1),
+(91, 50, 'small', 16.80, 0, 1),
+(92, 50, 'medium', 21.00, 0, 1),
+(93, 50, 'large', 25.20, 0, 1),
+(94, 51, 'small', 16.80, 0, 1),
+(95, 51, 'medium', 21.00, 0, 1),
+(96, 51, 'large', 25.20, 0, 1),
+(97, 52, 'small', 18.40, 0, 1),
+(98, 52, 'medium', 23.00, 0, 1),
+(99, 52, 'large', 27.60, 0, 1),
+(100, 53, 'small', 9.60, 0, 1),
+(101, 53, 'medium', 12.00, 0, 1),
+(102, 53, 'large', 14.40, 0, 1),
+(103, 54, 'small', 9.60, 0, 1),
+(104, 54, 'medium', 12.00, 0, 1),
+(105, 54, 'large', 14.40, 0, 1),
+(106, 55, 'small', 9.60, 0, 1),
+(107, 55, 'medium', 12.00, 0, 1),
+(108, 55, 'large', 14.40, 0, 1);
 
 -- --------------------------------------------------------
 
@@ -940,16 +1091,14 @@ CREATE TABLE `remote_access_sessions` (
 --
 
 INSERT INTO `remote_access_sessions` (`id`, `super_admin_id`, `branch_id`, `admin_id`, `admin_name`, `branch_name`, `is_active`, `entered_at`, `exited_at`) VALUES
-(3, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 12:55:45', '2026-09-22 13:33:29'),
-(4, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 13:50:15', '2026-09-22 13:50:20'),
-(5, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 13:50:50', '2026-09-22 13:56:16'),
-(6, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 13:57:33', '2026-09-22 13:57:37'),
-(7, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 14:04:32', '2026-09-22 14:05:00'),
-(8, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 14:08:45', '2026-09-22 14:09:23'),
-(9, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 14:09:36', '2026-09-22 14:22:36'),
-(10, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 14:22:57', '2026-09-22 15:21:01'),
-(11, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 0, '2026-09-22 16:36:06', '2026-09-22 16:37:29'),
-(12, 8, 26, 45, 'jusde henz', 'IPIL BRANCH', 1, '2026-09-22 17:50:59', NULL);
+(19, 8, 32, 68, '123 123', 'sdad', 0, '2026-09-22 20:55:52', '2026-09-22 20:56:39'),
+(20, 8, 32, 68, '123 123', 'sdad', 0, '2026-09-22 20:57:08', '2026-09-22 20:57:12'),
+(21, 8, 31, 67, 'asdas asdas', '12312', 0, '2026-09-22 20:57:14', '2026-09-22 20:57:19'),
+(22, 8, 32, 68, '123 123', 'sdad', 0, '2026-09-22 20:57:20', '2026-09-22 20:57:36'),
+(23, 8, 32, 68, '123 123', 'sdad', 1, '2026-09-22 20:57:38', NULL),
+(24, 8, 31, 67, 'asdas asdas', '12312', 0, '2026-09-22 22:02:50', '2026-09-22 22:02:53'),
+(25, 8, 31, 67, 'asdas asdas', '12312', 0, '2026-10-14 18:59:45', '2026-10-14 18:59:52'),
+(26, 8, 33, 74, 'dasd 121', '1221', 0, '2026-10-14 18:59:54', '2026-10-14 19:00:01');
 
 -- --------------------------------------------------------
 
@@ -1005,7 +1154,8 @@ CREATE TABLE `riders` (
 --
 
 INSERT INTO `riders` (`id`, `user_id`, `branch_id`, `first_name`, `last_name`, `phone`, `profile_image`, `resume_file`, `resume_name`, `vehicle_type`, `vehicle_plate`, `license_number`, `is_online`, `current_latitude`, `current_longitude`, `last_location_update`, `total_deliveries`, `total_earnings`, `rating`, `created_at`, `updated_at`) VALUES
-(4, 46, 26, 'rider', 'rider', '121212', NULL, '/ordertaker/backend/uploads/resumes/resume_46_1790085835.pdf', 'Jusde Resume.pdf', 'motorcycle', NULL, NULL, 0, NULL, NULL, NULL, 0, 0.00, 5.00, '2026-09-22 13:33:22', '2026-09-22 14:03:55');
+(5, 70, 31, '12', '121', '121', NULL, NULL, NULL, 'motorcycle', NULL, NULL, 0, NULL, NULL, NULL, 0, 0.00, 5.00, '2026-09-22 20:56:33', '2026-09-22 20:56:33'),
+(6, 73, 32, 'juan', 'tamad', '2121', NULL, NULL, NULL, 'motorcycle', NULL, NULL, 1, NULL, NULL, '2026-09-22 21:47:23', 0, 0.00, 5.00, '2026-09-22 21:06:27', '2026-09-22 21:47:23');
 
 -- --------------------------------------------------------
 
@@ -1088,10 +1238,20 @@ CREATE TABLE `users` (
 
 INSERT INTO `users` (`id`, `email`, `password`, `role`, `is_active`, `status`, `email_verified`, `created_at`, `updated_at`) VALUES
 (8, 'superadmin@coffeelang.com', '$2y$10$g9wGhBkCmSbcp2DZ653./eyCuYLvPE4RcfTFIovU.sxX2iQXx9SI.', 'super_admin', 1, 'active', 1, '2026-09-20 06:02:44', '2026-09-21 16:09:48'),
-(45, 'jusde@admin.com', '$2y$10$oNwXO/Ue5DOyttuQrBH1puJksuJOMRbjlSM7mMy6cGsDNY94lW.gu', 'admin', 1, 'active', 0, '2026-09-22 12:36:02', '2026-09-22 12:36:02'),
-(46, 'rider1@gmail.com', '$2y$10$P5ooZ4mGL8QvIu96gUn/Se7/GbYzEq0kw0.jI5mNsYxTDIOxbBsLO', 'rider', 1, 'active', 0, '2026-09-22 13:33:22', '2026-09-22 14:31:46'),
-(47, 'jusde@cashier.com', '$2y$10$UdxFY1nDzmg4AKlXGSQrKuKxFkdRurrgILeOxvBcbT7.vFQ7N7.VK', 'cashier', 1, 'active', 0, '2026-09-22 14:04:54', '2026-09-22 16:37:53'),
-(48, 'jussdee@gmail.com', '$2y$10$ebZoXkBhcoY2UTaa3qjpBO9qwT2z6c6/SsRo47UjFkVzMEAEZSHvO', 'cashier', 0, 'fired', 0, '2026-09-22 14:09:17', '2026-09-22 14:09:31');
+(55, 'jusde@admin.com', '$2y$10$OuGNxPTeUTldoRQFH.XXQeZ24vkqP3W/SQbMgcV8kVFr/6nNEKBna', 'admin', 1, 'active', 0, '2026-09-22 19:05:27', '2026-09-22 19:05:27'),
+(56, 'jusdhenz@gmail.com', '$2y$10$V6HDkHhlaSmxk7ljKQeEfu9XS6nkUY2OhZWy9xP3HQ9iBMOBjoLOS', 'customer', 1, 'active', 0, '2026-09-22 19:08:38', '2026-09-22 19:08:38'),
+(57, 'jusde@cashier@gmail.com', '$2y$10$1rzOSB07y3Cj6Hqnmhb6me4ViCZVnkuV7EHZTOmwkjKBgeJMHY8Ha', 'cashier', 0, 'fired', 0, '2026-09-22 19:09:24', '2026-09-22 19:10:02'),
+(58, 'jusde1@cashier.com', '$2y$10$hWyJwrGSTnyhU2lAQtf8auYbqYeuwI/I1UeJgSbxGh0YOODaAplgm', 'cashier', 0, 'fired', 0, '2026-09-22 19:10:23', '2026-09-22 20:17:04'),
+(59, 'jusde11@cashier.com', '$2y$10$wxu02kAn4TW8h8WOLmm6sOHLNBKu1kscrhjSvaD2/DpdnrxOSbVVK', 'cashier', 0, 'fired', 0, '2026-09-22 19:38:08', '2026-09-22 20:17:06'),
+(67, 'q@g.com', '$2y$10$oAc37uyxCOGHkFIJeQNivOBel1nNXrL9kCTN0Wpvo21cqdmZFauzK', 'admin', 1, 'active', 0, '2026-09-22 20:52:09', '2026-09-22 20:52:09'),
+(68, '123@g.com', '$2y$10$CNH9QJOYTYQH6E0SKexfDOoJzn4TBBozLvX5nTYaKL7uoxUij7jyy', 'admin', 1, 'active', 0, '2026-09-22 20:52:45', '2026-09-22 20:52:45'),
+(69, 'jay@gmail.com', '$2y$10$tnwIgRiOARg979hLun6abuGLv1sleapRTDfeZEN.nhiNr2yM.EX.O', 'customer', 1, 'active', 0, '2026-09-22 20:54:17', '2026-09-22 20:54:17'),
+(70, 'ASDAS@g.com', '$2y$10$JB/UZZZVsz6lN9Wbs.E9muRtHZhaWVDIR4ZC4zzthf.Bg8pFxTiba', 'rider', 1, 'active', 0, '2026-09-22 20:56:33', '2026-09-22 20:56:33'),
+(71, '2@g.com', '$2y$10$OfrqjXxFM54HGhgo.6ADnefGCpsi90O9ZrtwVluuNWtBwrKs5ldNS', 'cashier', 0, 'suspended', 0, '2026-09-22 20:57:04', '2026-10-14 18:59:25'),
+(72, 'jusd1e@gmail.com', '$2y$10$cZKi7j/QGP3nKLqPab/jl.oRrN5nLU0CAahFFZFtRWlhSis0t1a9K', 'cashier', 1, 'active', 0, '2026-09-22 21:00:15', '2026-09-22 21:00:15'),
+(73, 'susuki@gmail.com', '$2y$10$zT83zw7whdnkmr1peZdAa.WWtcSetiQeRm00ArGlCuCHJHv9cFA1W', 'rider', 1, 'active', 0, '2026-09-22 21:06:27', '2026-09-22 21:06:27'),
+(74, '34@gmail.com', '$2y$10$LWxAgvfNMmUdl8OhWUa1QeR4BQdTYxSNqgHB6xEZ73yjTbdMc8aoG', 'admin', 1, 'active', 0, '2026-09-22 22:07:18', '2026-09-22 22:07:18'),
+(75, 'test1@email.com', '$2y$10$XZ8Z0h4St0sHf1CA.MdjYenANLH4jfVDmeuwLwugGC12/lxXzpB4S', 'cashier', 1, 'active', 0, '2026-10-14 20:10:43', '2026-10-14 20:10:43');
 
 --
 -- Indexes for dumped tables
@@ -1255,7 +1415,7 @@ ALTER TABLE `orders`
   ADD KEY `status` (`status`),
   ADD KEY `order_type` (`order_type`),
   ADD KEY `created_at` (`created_at`),
-  ADD KEY `fk_order_branch` (`branch_id`);
+  ADD KEY `idx_orders_branch_id` (`branch_id`);
 
 --
 -- Indexes for table `order_items`
@@ -1380,25 +1540,25 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `activity_logs`
 --
 ALTER TABLE `activity_logs`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=207;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=335;
 
 --
 -- AUTO_INCREMENT for table `admins`
 --
 ALTER TABLE `admins`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=18;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=25;
 
 --
 -- AUTO_INCREMENT for table `announcements`
 --
 ALTER TABLE `announcements`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=20;
 
 --
 -- AUTO_INCREMENT for table `branches`
 --
 ALTER TABLE `branches`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=27;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;
 
 --
 -- AUTO_INCREMENT for table `carts`
@@ -1416,13 +1576,13 @@ ALTER TABLE `cart_items`
 -- AUTO_INCREMENT for table `cashiers`
 --
 ALTER TABLE `cashiers`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
 
 --
 -- AUTO_INCREMENT for table `categories`
 --
 ALTER TABLE `categories`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=38;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=41;
 
 --
 -- AUTO_INCREMENT for table `coupons`
@@ -1434,13 +1594,13 @@ ALTER TABLE `coupons`
 -- AUTO_INCREMENT for table `customers`
 --
 ALTER TABLE `customers`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
 -- AUTO_INCREMENT for table `deliveries`
 --
 ALTER TABLE `deliveries`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- AUTO_INCREMENT for table `discounts`
@@ -1464,31 +1624,31 @@ ALTER TABLE `gps_locations`
 -- AUTO_INCREMENT for table `inventory`
 --
 ALTER TABLE `inventory`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=58;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=66;
 
 --
 -- AUTO_INCREMENT for table `loyalty_points`
 --
 ALTER TABLE `loyalty_points`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=47;
 
 --
 -- AUTO_INCREMENT for table `notifications`
 --
 ALTER TABLE `notifications`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=36;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=49;
 
 --
 -- AUTO_INCREMENT for table `orders`
 --
 ALTER TABLE `orders`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=35;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=55;
 
 --
 -- AUTO_INCREMENT for table `order_items`
 --
 ALTER TABLE `order_items`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=50;
 
 --
 -- AUTO_INCREMENT for table `payments`
@@ -1506,19 +1666,19 @@ ALTER TABLE `payment_methods`
 -- AUTO_INCREMENT for table `products`
 --
 ALTER TABLE `products`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=48;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=56;
 
 --
 -- AUTO_INCREMENT for table `product_images`
 --
 ALTER TABLE `product_images`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=40;
 
 --
 -- AUTO_INCREMENT for table `product_sizes`
 --
 ALTER TABLE `product_sizes`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=85;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=109;
 
 --
 -- AUTO_INCREMENT for table `qr_orders`
@@ -1536,7 +1696,7 @@ ALTER TABLE `ratings`
 -- AUTO_INCREMENT for table `remote_access_sessions`
 --
 ALTER TABLE `remote_access_sessions`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=27;
 
 --
 -- AUTO_INCREMENT for table `reviews`
@@ -1548,7 +1708,7 @@ ALTER TABLE `reviews`
 -- AUTO_INCREMENT for table `riders`
 --
 ALTER TABLE `riders`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT for table `super_admins`
@@ -1566,7 +1726,7 @@ ALTER TABLE `system_settings`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=51;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=76;
 
 --
 -- Constraints for dumped tables
@@ -1671,7 +1831,8 @@ ALTER TABLE `orders`
   ADD CONSTRAINT `fk_order_branch` FOREIGN KEY (`branch_id`) REFERENCES `branches` (`id`) ON DELETE SET NULL,
   ADD CONSTRAINT `fk_order_cashier` FOREIGN KEY (`cashier_id`) REFERENCES `cashiers` (`id`) ON DELETE SET NULL,
   ADD CONSTRAINT `fk_order_customer` FOREIGN KEY (`customer_id`) REFERENCES `customers` (`id`) ON DELETE CASCADE,
-  ADD CONSTRAINT `fk_order_rider` FOREIGN KEY (`rider_id`) REFERENCES `riders` (`id`) ON DELETE SET NULL;
+  ADD CONSTRAINT `fk_order_rider` FOREIGN KEY (`rider_id`) REFERENCES `riders` (`id`) ON DELETE SET NULL,
+  ADD CONSTRAINT `fk_orders_branch` FOREIGN KEY (`branch_id`) REFERENCES `branches` (`id`) ON DELETE SET NULL ON UPDATE CASCADE;
 
 --
 -- Constraints for table `order_items`
